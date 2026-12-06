@@ -15,9 +15,10 @@ web_prediksi_js/
 1. Jalankan notebook Colab sampai sel "Export untuk Website JavaScript",
    lalu download model_rf.json dan scaler.json.
 2. Letakkan keduanya di folder model/.
-3. Buka folder ini di VS Code, lalu di terminal:
-   npm install
-   npm start          (atau: npm run dev, otomatis restart saat file diedit)
-4. Buka http://localhost:3000
+3. Buka folder proyek di VS Code, lalu di terminal:
+   npm install (Download node.js jika belum)
+   npm install express
+   npm run dev          
+5. Buka http://localhost:3000
 
 Membutuhkan Node.js versi 18 atau lebih baru.
