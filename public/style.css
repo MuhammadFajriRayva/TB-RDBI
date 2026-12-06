@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f2f4f8; margin: 0; padding: 24px; color: #222; }
+.card { max-width: 480px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+h1 { font-size: 22px; margin-top: 0; }
+.desc { color: #555; font-size: 14px; }
+label { display: block; margin: 14px 0 4px; font-size: 14px; font-weight: bold; }
+input { width: 100%; padding: 8px; border: 1px solid #bbb; border-radius: 6px; font-size: 15px; }
+button { margin-top: 20px; width: 100%; padding: 11px; background: #2d6cdf; color: #fff; border: 0; border-radius: 6px; font-size: 16px; cursor: pointer; }
+button:hover { background: #1f55b8; }
+button:disabled { background: #8aa8e0; cursor: wait; }
+.hasil { margin-top: 20px; padding: 16px; background: #e8f5e9; border-radius: 8px; text-align: center; }
+.hasil b { display: block; margin-top: 4px; font-size: 26px; }
+.error { margin-top: 20px; padding: 12px; background: #fdecea; color: #b71c1c; border-radius: 8px; font-size: 14px; }

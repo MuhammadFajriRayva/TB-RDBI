@@ -1,0 +1,13 @@
+{
+  "name": "web-prediksi-listrik",
+  "version": "1.0.0",
+  "description": "Website prediksi konsumsi listrik (Node.js + Express)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  }
+}

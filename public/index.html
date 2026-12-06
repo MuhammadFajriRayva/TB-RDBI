@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prediksi Konsumsi Listrik</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Prediksi Total Konsumsi Listrik</h1>
+    <p class="desc">Masukkan kondisi cuaca dan waktu untuk memprediksi total konsumsi listrik (Zone 1 + Zone 2 + Zone 3).</p>
+
+    <form id="form-prediksi">
+      <label for="waktu">Tanggal dan Jam</label>
+      <input type="datetime-local" id="waktu" name="waktu" value="2017-07-12T14:00" required>
+
+      <label for="temperature">Temperature (°C)</label>
+      <input type="number" step="any" id="temperature" name="temperature" value="25" required>
+
+      <label for="humidity">Humidity (%)</label>
+      <input type="number" step="any" id="humidity" name="humidity" value="60" required>
+
+      <label for="windspeed">Wind Speed</label>
+      <input type="number" step="any" id="windspeed" name="windspeed" value="0.08" required>
+
+      <label for="general_diffuse">General Diffuse Flows</label>
+      <input type="number" step="any" id="general_diffuse" name="general_diffuse" value="300" required>
+
+      <label for="diffuse">Diffuse Flows</label>
+      <input type="number" step="any" id="diffuse" name="diffuse" value="100" required>
+
+      <button type="submit" id="tombol">Prediksi</button>
+    </form>
+
+    <div id="hasil" class="hasil" hidden></div>
+    <div id="error" class="error" hidden></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
